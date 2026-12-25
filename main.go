@@ -3,7 +3,10 @@ package main
 import "fmt"
 
 func main(){
-	fmt.Println("Ajay Rathore")
-	fmt.Println("backend engineer")
-	fmt.Println("to become distributed backend engineer")
+  age := 21
+price := 99.50
+name := "Ajay"
+isStudent := true
+
+fmt.Printf("%T\n%T\n%T\n%T\n",age,price,name,isStudent)
 }
