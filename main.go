@@ -3,10 +3,9 @@ package main
 import "fmt"
 
 func main(){
-  age := 21
-price := 99.50
-name := "Ajay"
-isStudent := true
+  arr := [4]int{10,20,30,40}
 
-fmt.Printf("%T\n%T\n%T\n%T\n",age,price,name,isStudent)
+  for _,value := range arr {
+	fmt.Println(value)
+  }
 }
