@@ -3,9 +3,9 @@ package main
 import "fmt"
 
 func main(){
-  arr := [4]int{10,20,30,40}
+  numbers := make([]int ,3 ,5)
 
-  for _,value := range arr {
-	fmt.Println(value)
-  }
+  fmt.Println(numbers)
+  fmt.Println(len(numbers))
+  fmt.Println(cap(numbers))
 }
