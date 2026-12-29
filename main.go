@@ -2,16 +2,17 @@ package main
 
 import "fmt"
 
-func main(){
- student := map[string]int {
-  "Ajay" : 94,
-  "Rahul" : 93,
-  "Aman" : 92,
- }
+func Square(a int)int{
+  return a*a
+}
 
- student["aditi"] = 91
- 
- for names,marks := range student{
-  fmt.Println(names,marks)
- }
+func main(){
+  var val int
+
+  fmt.Print("Enter Your Value")
+  fmt.Scan(&val)
+
+  result := Square(val)
+
+  fmt .Println(result)
 }
