@@ -3,10 +3,15 @@ package main
 import "fmt"
 
 func main(){
-  student := make(map[string]int)
+ student := map[string]int {
+  "Ajay" : 94,
+  "Rahul" : 93,
+  "Aman" : 92,
+ }
 
-  student["ajay"]=94
-  student["rahul"]=93
-
-  fmt.Println(student)
+ student["aditi"] = 91
+ 
+ for names,marks := range student{
+  fmt.Println(names,marks)
+ }
 }
