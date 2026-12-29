@@ -3,9 +3,10 @@ package main
 import "fmt"
 
 func main(){
-  numbers := make([]int ,3 ,5)
+  student := make(map[string]int)
 
-  fmt.Println(numbers)
-  fmt.Println(len(numbers))
-  fmt.Println(cap(numbers))
+  student["ajay"]=94
+  student["rahul"]=93
+
+  fmt.Println(student)
 }
