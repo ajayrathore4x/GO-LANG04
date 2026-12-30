@@ -2,17 +2,24 @@ package main
 
 import "fmt"
 
-func Square(a int)int{
-  return a*a
+type Employee struct {
+  Name string
+  Salary int
+}
+
+func (e Employee) display(){
+  fmt.Println(e.Name , e.Salary)
+}
+
+func (e *Employee) increaseSalary(amount int){
+  e.Salary += amount
 }
 
 func main(){
-  var val int
+  emp := Employee{"Ajay", 30000}
 
-  fmt.Print("Enter Your Value")
-  fmt.Scan(&val)
+  emp.display()
+  emp.increaseSalary(5000)
 
-  result := Square(val)
-
-  fmt .Println(result)
+  emp.display()
 }
